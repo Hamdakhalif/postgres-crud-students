@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# venv
+app/.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
